@@ -275,7 +275,7 @@
 2026-02: Farm robot - string manipulation
 2026-03: Foggy Forest - 2D coordinates / rotation
 2026-04: Barcode scans - string manipulation
-2026-05:
+2026-05: Microwave buttons - VM
 2026-06:
 2026-07:
 2026-08:
